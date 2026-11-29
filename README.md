@@ -1,7 +1,6 @@
 
 <p align=center>
-  <img src="https://komarev.com/ghpvc/?username=your-github-username&label=Purr&color=C7D00D">
-</p>
+<a href="https://hits.sh/github.com/silkyisstupid/"><img alt="Hits" src="https://hits.sh/github.com/silkyisstupid.svg?label=purr&color=C7D00D&labelColor=FFD484"/></a>
 
   ![image alt](https://github.com/silkyisstupid/silkyisstupid/blob/4c544d0556dd1e599c7f861148fada3a42367964/711%20Sem%20T%C3%ADtulo_20261124193858.png) 
 <p align=center>𓏪 &nbsp; &nbsp; ${\textsf{\color{#FF9F32}minor}}$ &nbsp; &nbsp; ◞ &nbsp; 
